@@ -64,7 +64,7 @@ Backend разделён на маршруты, схемы данных, CRUD-о
 
 `React` `TypeScript` `C#` `ASP.NET Core 8` `EF Core`
 
-**[Код и инструкция запуска →](https://github.com/yasmina777-kz/lecturer-app)**
+**[Интерактивная презентация ↗](https://ai-mentor-presentation.vercel.app/)** · **[Код и инструкция запуска →](https://github.com/yasmina777-kz/lecturer-app)**
 
 ---
 
